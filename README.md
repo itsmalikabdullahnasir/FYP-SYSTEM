@@ -38,7 +38,7 @@ A comprehensive Final Year Project (FYP) management system built with Next.js 16
 ## Project Structure
 
 ```
-fyp-management-system/
+FYP-SYSTEM/
 ├── app/                      # Next.js app directory
 │   ├── admin/               # Admin dashboard pages
 │   ├── coordinator/         # Coordinator dashboard pages
@@ -82,7 +82,7 @@ fyp-management-system/
 1. **Clone the repository**
 ```bash
 git clone <repository-url>
-cd fyp-management-system
+cd FYP-SYSTEM
 ```
 
 2. **Install dependencies**
