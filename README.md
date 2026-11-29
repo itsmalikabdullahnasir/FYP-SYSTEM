@@ -74,7 +74,7 @@ FYP-SYSTEM/
 ## Getting Started
 
 ### Prerequisites
-- Node.js 18+ and npm/pnpm
+- Node.js 20.9+ and npm/pnpm (required by Next.js 16)
 - MongoDB (local or cloud instance)
 
 ### Installation
