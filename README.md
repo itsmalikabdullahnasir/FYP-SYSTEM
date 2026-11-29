@@ -128,7 +128,7 @@ After database initialization, use these credentials:
 - **Password**: admin123
 
 ### Coordinator
-- **Email**: coordinator.cs@university.edu
+- **Email**: coordinator@university.edu
 - **Password**: coord123
 
 ### Sample Supervisor
